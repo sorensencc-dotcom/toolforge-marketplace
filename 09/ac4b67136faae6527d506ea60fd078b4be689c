@@ -1,0 +1,16 @@
+plugins/worktree-cleanup/README.md
+  h_5c172e9b435f5a 7,11,16,18,21,23,26-31,34-38
+plugins/worktree-cleanup/skills/worktree-cleanup/SKILL.md
+  h_5c172e9b435f5a 18-19,23-26,29-30,37,40-41,46,49,51-68,81-88,91-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "09ac4b67136faae6527d506ea60fd078b4be689c",
+  "prompts": {},
+  "humans": {
+    "h_5c172e9b435f5a": {
+      "author": "Chris Sorensen <sorensencc@gmail.com>"
+    }
+  }
+}
